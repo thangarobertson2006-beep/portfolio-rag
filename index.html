@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thanga Rabertson | AI Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;font-family:Arial,sans-serif}
+body{background:#080d19;color:#e5e7eb}
+header{background:#111827;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:24px;font-weight:bold;color:#38bdf8}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:#38bdf8}
+section{padding:75px 10%}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.hero h1{font-size:48px;margin-bottom:15px}
+.hero h1 span{color:#38bdf8}
+.hero h2{color:#38bdf8;margin-bottom:15px}
+.hero p{color:#94a3b8;line-height:1.8;max-width:600px}
+.profile{width:250px;height:250px;border-radius:50%;background:linear-gradient(135deg,#0284c7,#172554);border:5px solid #38bdf8;display:flex;justify-content:center;align-items:center;font-size:85px;box-shadow:0 0 30px #0284c755}
+.btn{display:inline-block;background:#0284c7;color:white;padding:12px 22px;border-radius:7px;text-decoration:none;margin-top:20px;border:none;cursor:pointer}
+.btn:hover{background:#0369a1}
+.title{text-align:center;color:#38bdf8;font-size:32px;margin-bottom:35px}
+.about p{text-align:center;line-height:1.9;color:#cbd5e1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111c30;border:1px solid #263449;border-radius:12px;padding:25px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#38bdf8}
+.card h3{color:#38bdf8;margin-bottom:12px}
+.card p,.card li{color:#cbd5e1;line-height:1.8}
+.card ul{padding-left:20px}
+.badge{display:inline-block;padding:9px 16px;background:#164e63;color:#67e8f9;border-radius:20px;margin:6px}
+.project{border-left:4px solid #38bdf8}
+
+/* CHATBOT */
+.chat-section{background:#0e1728}
+.chat-container{max-width:800px;margin:auto;background:#111c30;border:1px solid #334155;border-radius:15px;overflow:hidden}
+.chat-header{background:#0284c7;padding:20px;display:flex;justify-content:space-between}
+.chat-header h3{color:white}
+.status{color:#dcfce7;font-size:13px}
+.chat-info{padding:12px 20px;background:#172b40;color:#7dd3fc;font-size:13px}
+.chat-box{height:350px;overflow-y:auto;padding:20px}
+.message{padding:13px 16px;border-radius:10px;margin-bottom:13px;max-width:85%;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.bot{background:#263449;color:white}
+.user{background:#0369a1;color:white;margin-left:auto}
+.chat-input{display:flex;padding:15px;gap:10px;border-top:1px solid #334155}
+.chat-input input{flex:1;min-width:0;padding:13px;background:#0b1424;color:white;border:1px solid #475569;border-radius:8px;outline:none}
+.chat-input button{padding:12px 22px;background:#0284c7;color:white;border:0;border-radius:8px;cursor:pointer}
+.suggestions{display:flex;gap:8px;flex-wrap:wrap;padding:0 15px 15px}
+.suggestions button{padding:8px 12px;border-radius:20px;border:1px solid #475569;background:#1e293b;color:#7dd3fc;cursor:pointer}
+.contact{text-align:center;line-height:2.5;color:#cbd5e1}
+.contact a{color:#38bdf8;text-decoration:none}
+footer{text-align:center;padding:25px;background:#111827;color:#94a3b8}
+@media(max-width:768px){
+header{flex-direction:column;gap:15px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+.hero{flex-direction:column-reverse;text-align:center;padding-top:50px}
+.hero h1{font-size:35px}
+.profile{width:190px;height:190px;font-size:65px}
+section{padding:55px 6%}
+.chat-input{flex-wrap:wrap}
+.chat-input input{flex-basis:100%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">THANGA.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#chatbot">AI Chat</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Hello, I'm <span>Thanga Rabertson</span></h1>
+<h2>B.Tech - Artificial Intelligence and Data Science</h2>
+<p>
+Enthusiastic and motivated AI and Data Science student seeking
+opportunities to apply technical knowledge, improve professional
+skills and contribute to innovative projects.
+</p>
+<a href="#projects" class="btn">View My Projects</a>
+<a href="#chatbot" class="btn">Ask My AI</a>
+</div>
+<div class="profile">👨‍💻</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="title">About Me</h2>
+<p>
+I am Thanga Rabertson, currently pursuing B.Tech in Artificial
+Intelligence and Data Science at RVS College of Engineering
+and Technology (2024-2028). I am interested in React JS,
+Web Development, Artificial Intelligence and Data Science.
+I enjoy learning new technologies, solving problems and
+developing innovative projects.
+</p>
+</section>
+
+<section id="education">
+<h2 class="title">Education</h2>
+<div class="cards">
+<div class="card">
+<h3>B.Tech - AI & Data Science</h3>
+<p>RVS College of Engineering and Technology</p>
+<p>2024 - 2028</p>
+<p>Currently Pursuing</p>
+</div>
+<div class="card">
+<h3>Higher Secondary</h3>
+<p>Mary Immaculate Matriculation Higher Secondary School</p>
+<p>Percentage: 74%</p>
+</div>
+<div class="card">
+<h3>SSLC</h3>
+<p>Percentage: 59.8%</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Technical Skills</h2>
+<div class="cards">
+<div class="card">
+<h3>React JS</h3>
+<p>Frontend development and React JS concepts.</p>
+</div>
+<div class="card">
+<h3>Web Development</h3>
+<p>Building responsive and user-friendly websites.</p>
+</div>
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>Interest in intelligent applications and AI technologies.</p>
+</div>
+<div class="card">
+<h3>Data Science</h3>
+<p>Interest in data analysis and data-driven solutions.</p>
+</div>
+</div>
+</section>
+
+<section id="softskills">
+<h2 class="title">Soft Skills</h2>
+<div style="text-align:center">
+<span class="badge">Communication</span>
+<span class="badge">Teamwork</span>
+<span class="badge">Problem Solving</span>
+<span class="badge">Time Management</span>
+<span class="badge">Quick Learning</span>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">My Projects</h2>
+<div class="cards">
+<div class="card project">
+<h3>Government Scheme Intelligence</h3>
+<p>
+Developed a project focused on providing information about
+government schemes.
+</p>
+<br>
+<p>
+<strong>Objective:</strong> Help users understand and access
+relevant government scheme information.
+</p>
+<br>
+<p><strong>Project Focus:</strong> Government scheme information
+and accessibility.
+</p>
+</div>
+</div>
+</section>
+
+<section id="certification">
+<h2 class="title">Certifications</h2>
+<div class="cards">
+<div class="card">
+<h3>React JS Certification</h3>
+<p>Completed React JS Certification.</p>
+</div>
+</div>
+</section>
+
+<section id="languages">
+<h2 class="title">Languages</h2>
+<div style="text-align:center">
+<span class="badge">Tamil</span>
+<span class="badge">English</span>
+</div>
+</section>
+
+<section class="chat-section" id="chatbot">
+<h2 class="title">AI Resume Assistant</h2>
+<p style="text-align:center;color:#94a3b8;margin-bottom:25px">
+Ask anything about my resume. My AI assistant will retrieve
+relevant information from my resume knowledge base.
+</p>
+
+<div class="chat-container">
+<div class="chat-header">
+<h3>🤖 Thanga's AI Assistant</h3>
+<span class="status">● Online</span>
+</div>
+
+<div class="chat-info">
+RAG-Based Resume Question Answering Demo
+</div>
+
+<div class="chat-box" id="chatBox">
+<div class="message bot">
+Hello! Welcome to Thanga Rabertson's portfolio.
+
+Ask me about my education, technical skills, projects,
+certifications or experience!
+</div>
+</div>
+
+<div class="suggestions">
+<button onclick="askQuestion('Tell me about yourself')">About Me</button>
+<button onclick="askQuestion('What are your skills?')">Skills</button>
+<button onclick="askQuestion('Explain your project')">Projects</button>
+<button onclick="askQuestion('What is your education?')">Education</button>
+<button onclick="askQuestion('What certifications do you have?')">Certification</button>
+</div>
+
+<div class="chat-input">
+<input id="question" type="text" placeholder="Ask about my resume...">
+<button onclick="sendMessage()">Send</button>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Me</h2>
+<div class="contact">
+<p>📞 Phone: <a href="tel:6369086374">6369086374</a></p>
+<p>📧 Email: <a href="mailto:thangarobertson2006@gmail.com">thangarobertson2006@gmail.com</a></p>
+<p>📍 Tamil Nadu, India</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Thanga Rabertson | AI & Data Science Portfolio</p>
+</footer>
+
+<script>
+
+// RESUME KNOWLEDGE BASE
+
+const resumeKnowledge = [
+{
+topic:"Personal Information",
+text:"Thanga Rabertson is a B.Tech Artificial Intelligence and Data Science student. His phone number is 6369086374 and his email is thangarobertson2006@gmail.com."
+},
+{
+topic:"Career Objective",
+text:"Thanga is an enthusiastic and motivated B.Tech Artificial Intelligence and Data Science student seeking opportunities to apply technical knowledge, improve professional skills and contribute to innovative projects."
+},
+{
+topic:"Education",
+text:"Thanga is pursuing B.Tech Artificial Intelligence and Data Science at RVS College of Engineering and Technology from 2024 to 2028."
+},
+{
+topic:"Higher Secondary",
+text:"Thanga completed Higher Secondary Education at Mary Immaculate Matriculation Higher Secondary School with 74 percentage."
+},
+{
+topic:"SSLC",
+text:"Thanga completed SSLC with 59.8 percentage."
+},
+{
+topic:"Technical Skills",
+text:"Thanga's technical skills include React JS, Web Development, Artificial Intelligence and Data Science."
+},
+{
+topic:"Project",
+text:"Government Scheme Intelligence is Thanga's project. It focuses on providing information about government schemes and helping users understand and access relevant government scheme information."
+},
+{
+topic:"Certification",
+text:"Thanga completed React JS Certification."
+},
+{
+topic:"Soft Skills",
+text:"Thanga's soft skills are Communication, Teamwork, Problem Solving, Time Management and Quick Learning."
+},
+{
+topic:"Languages",
+text:"Thanga knows Tamil and English."
+}
+];
+
+// TOKENIZATION
+
+function tokenize(text){
+return text.toLowerCase()
+.replace(/[^a-z0-9\s]/g,"")
+.split(/\s+/)
+.filter(word=>word.length>1);
+}
+
+// RETRIEVAL
+
+function retrieveDocuments(question){
+
+const words=tokenize(question);
+
+const results=resumeKnowledge.map(doc=>{
+
+const documentWords=tokenize(doc.topic+" "+doc.text);
+
+let score=0;
+
+words.forEach(word=>{
+if(documentWords.includes(word)){
+score++;
+}
+});
+
+return {...doc,score};
+
+});
+
+return results
+.filter(doc=>doc.score>0)
+.sort((a,b)=>b.score-a.score)
+.slice(0,3);
+
+}
+
+// RESPONSE GENERATION
+
+function generateAnswer(question,documents){
+
+if(documents.length===0){
+return "Sorry, I couldn't find this information in Thanga Rabertson's resume. Please ask about education, skills, projects, certification or personal information.";
+}
+
+return documents.map(doc=>doc.text).join("\n\n");
+
+}
+
+// DISPLAY MESSAGE
+
+function addMessage(message,type){
+
+const chatBox=document.getElementById("chatBox");
+
+const element=document.createElement("div");
+
+element.className="message "+type;
+
+element.textContent=message;
+
+chatBox.appendChild(element);
+
+chatBox.scrollTop=chatBox.scrollHeight;
+
+}
+
+// CHAT FUNCTION
+
+function sendMessage(){
+
+const input=document.getElementById("question");
+
+const question=input.value.trim();
+
+if(!question)return;
+
+addMessage(question,"user");
+
+input.value="";
+
+const retrieved=retrieveDocuments(question);
+
+const answer=generateAnswer(question,retrieved);
+
+setTimeout(()=>{
+
+addMessage(answer,"bot");
+
+if(retrieved.length>0){
+addMessage(
+"Retrieved Knowledge: "+retrieved.map(d=>d.topic).join(", "),
+"bot"
+);
+}
+
+},300);
+
+}
+
+// SUGGESTED QUESTIONS
+
+function askQuestion(question){
+
+document.getElementById("question").value=question;
+
+sendMessage();
+
+}
+
+// ENTER KEY
+
+document.getElementById("question").addEventListener("keydown",function(event){
+if(event.key==="Enter"){
+sendMessage();
+}
+});
+
+</script>
+
+</body>
+</html>
